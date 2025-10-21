@@ -1,0 +1,5 @@
+Company name: Meta CEO: Zuckerberg Phone number: 1-324-123-9999 Address: Silicon Valley Type: IT /
+
+Company name: Valve CEO: Gabe Newell Phone number: 2-345-678-2345 Address: Bellevue, Washington Type: Video game developer /
+
+Company name: Google CEO: Larry Page Phone number: 1-123-148-4558 Address: Googleplex Type: multinational technology company / 
